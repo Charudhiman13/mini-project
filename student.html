@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Certificate Generator</title>
+  <link rel="stylesheet" href="form.css">
+</head>
+<body>
+  <div class="form-container">
+    <img src="logo.jpg" alt="Logo" class="logo">
+    <h1>Student Certificate</h1>
+    <p class="tagline">Generate & Download Your Certificate</p>
+
+    <label for="name">Full Name</label>
+    <input type="text" id="name" placeholder="Enter your name">
+
+    <label for="course">Course</label>
+    <input type="text" id="course" placeholder="e.g. Web Development">
+
+    <label for="date">Date</label>
+    <input type="date" id="date">
+
+    <button class="generate-btn" onclick="generateCertificate('student')">Generate Certificate</button>
+    <p id="notification" class="hidden"> Certificate Generated!</p>
+
+    <div id="actionButtons" class="btn-group hidden">
+      <button onclick="openCertificate()"> View Certificate</button>
+      <button onclick="downloadCertificate()">Download Certificate</button>
+    </div>
+  </div>
+
+  <div id="certificate" class="certificate hidden">
+    <div class="cert-content">
+      <h1>Certificate of Achievement</h1>
+      <p>This certificate is proudly presented to</p>
+      <h2 id="certName">[Name]</h2>
+      <p>for successfully completing the course</p>
+      <h3 id="certCourse">[Course]</h3>
+      <p>in recognition of exceptional dedication, perseverance, and performance.</p>
+      <p>Date: <span id="certDate">[Date]</span></p>
+      <p>Certificate ID: <span id="certId">[ID]</span></p>
+      <div class="signature-area">
+        <div class="sign">
+          <img src="signature.png" alt="Signature">
+          <p><strong>Authorized Signatory</strong></p>
+        </div>
+      </div>
+      <div id="qrcode"></div>
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

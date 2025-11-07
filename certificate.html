@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>View Certificate</title>
+  <link rel="stylesheet" href="certificate.css">
+</head>
+<body>
+  <div class="top-buttons">
+    <button onclick="downloadCertificateFromView()"> Download</button>
+    <button class="home-btn" onclick="goHome()"> Home</button>
+  </div>
+
+  <div id="certificate" class="certificate">
+    <div class="cert-content">
+      <img src="logo.jpg" class="cert-logo" alt="Logo">
+      <h1 id="certTitle">Certificate</h1>
+      <p id="certLine1">This certificate is proudly presented to</p>
+      <h2 id="certName">[Name]</h2>
+      <p id="certLine2">for successfully completing the course</p>
+      <h3 id="certCourse">[Course]</h3>
+      <p id="certExtra"></p>
+      <p>Date: <span id="certDate">[Date]</span></p>
+      <p>Certificate ID: <span id="certId">[ID]</span></p>
+      <div class="signature-area">
+        <div class="sign">
+          <img src="signature.png" alt="Signature">
+          <p><strong id="signTitle">Authorized Signatory</strong></p>
+        </div>
+      </div>
+      <div id="qrcode"></div>
+    </div>
+  </div>
+
+  <!-- Libraries -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+  <script src="certificate.js"></script>
+</body>
+</html>

@@ -1,0 +1,202 @@
+/* General Page Styling */
+body {
+  margin: 0;
+  padding: 40px 0;
+  background: radial-gradient(circle at center, #0f172a, #1e293b);
+  font-family: 'Poppins', sans-serif;
+  color: #000;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Certificate Container */
+.certificate {
+  width: 90%;
+  max-width: 950px;
+  aspect-ratio: 4 / 3;
+  background: url("student certificate.png") no-repeat center center;
+  background-size: cover;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+  padding: 4%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  animation: fadeUp 1s ease;
+}
+/* Certificate Container */
+.certificate {
+  width: 90%;
+  max-width: 950px;
+  aspect-ratio: 4 / 3;
+  background: url("faculty certificate.jpg") no-repeat center center;
+  background-size: cover;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+  padding: 4%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  animation: fadeUp 1s ease;
+}
+
+/* Common Logo Placement */
+.cert-logo {
+  position: absolute;
+  top: 30px;
+  left: 40px;
+  width: 90px;
+  height: auto;
+  opacity: 0.95;
+}
+
+/* Certificate Content */
+.cert-content {
+  text-align: center;
+  max-width: 80%;
+  margin: 0 auto;
+}
+
+/* Title */
+.cert-content h1 {
+  font-size: clamp(28px, 4.5vw, 40px);
+  color: #111;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin-top: 60px;
+  margin-bottom: 30px;
+  text-transform: uppercase;
+  text-decoration: underline 2px solid #444;
+}
+
+/* Recipient Name */
+.cert-content h2 {
+  font-size: clamp(22px, 3.8vw, 32px);
+  color: #000;
+  margin: 15px 0;
+  font-weight: 600;
+}
+
+/* Course Name */
+.cert-content h3 {
+  font-size: clamp(18px, 3vw, 26px);
+  color: #111;
+  margin: 10px 0 25px;
+  font-weight: 500;
+}
+
+/* Paragraphs */
+.cert-content p {
+  color: #222;
+  font-size: clamp(14px, 2vw, 18px);
+  margin: 8px 0;
+  line-height: 1.6;
+  font-weight: 400;
+}
+
+/* Signature Section */
+.signature-area {
+  margin-top: 40px;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding-right: 10%;
+}
+
+.sign {
+  text-align: center;
+}
+.sign img {
+  width: 100px;
+  height: auto;
+  margin-bottom: 5px;
+  filter: drop-shadow(0 0 6px rgba(0,0,0,0.3));
+}
+.sign p {
+  font-size: 14px;
+  color: #333;
+  font-weight: 500;
+}
+
+/* QR Code */
+#qrcode {
+  margin-top: 20px;
+}
+
+/* 🌟 Certificate Page Buttons */
+.top-buttons {
+  position: fixed;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 15px;
+  z-index: 1000;
+}
+
+.top-buttons button {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: #fff;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 10px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgba(118, 75, 162, 0.4);
+  transition: all 0.3s ease-in-out;
+}
+
+/* 🪄 Hover Effects */
+.top-buttons button:hover {
+  transform: translateY(-3px) scale(1.03);
+  box-shadow: 0 0 20px rgba(102, 126, 234, 0.7);
+  background: linear-gradient(135deg, #6b8cff, #8e63c8);
+}
+
+/* 🧭 Home Button (Blue Theme) */
+.top-buttons .home-btn {
+  background: linear-gradient(135deg, #3498db, #1e73be);
+  box-shadow: 0 4px 15px rgba(52, 152, 219, 0.4);
+}
+.top-buttons .home-btn:hover {
+  background: linear-gradient(135deg, #45aaf2, #216bce);
+  box-shadow: 0 0 20px rgba(52, 152, 219, 0.8);
+}
+
+/* 💾 Download Button (Violet Theme) */
+.top-buttons .download-btn {
+  background: linear-gradient(135deg, #764ba2, #667eea);
+  box-shadow: 0 4px 15px rgba(118, 75, 162, 0.4);
+}
+.top-buttons .download-btn:hover {
+  background: linear-gradient(135deg, #8e63c8, #6b8cff);
+  box-shadow: 0 0 20px rgba(118, 75, 162, 0.7);
+}
+
+/* 🔘 Button Active (Pressed) State */
+.top-buttons button:active {
+  transform: scale(0.97);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+/* 💫 Entry Animation */
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.top-buttons {
+  animation: slideDown 0.6s ease-out;
+}
+
+

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Faculty Certificate Generator</title>
+  <link rel="stylesheet" href="form.css">
+</head>
+<body>
+  <div class="form-container">
+    <img src="logo.jpg" alt="Logo" class="logo">
+    <h1>Faculty Certificate</h1>
+    <p class="tagline">Recognizing Excellence in Teaching</p>
+
+    <label for="name">Faculty Name</label>
+    <input type="text" id="name" placeholder="Enter your name">
+
+    <label for="course">Subject / Department</label>
+    <input type="text" id="course" placeholder="e.g. Computer Science">
+
+    <label for="date">Date</label>
+    <input type="date" id="date">
+
+    <button class="generate-btn" onclick="generateCertificate('faculty')">Generate Certificate</button>
+    <p id="notification" class="hidden">Certificate Generated!</p>
+
+    <div id="actionButtons" class="btn-group hidden">
+      <button onclick="openCertificate()"> View Certificate</button>
+      <button onclick="downloadCertificate()"> Download Certificate</button>
+    </div>
+  </div>
+
+  <div id="certificate" class="certificate hidden faculty-template">
+    <div class="cert-content">
+      <h1>Certificate of Appreciation</h1>
+      <p>This certificate is awarded to</p>
+      <h2 id="certName">[Name]</h2>
+      <p>for exceptional contribution and dedication in</p>
+      <h3 id="certCourse">[Department]</h3>
+      <p>We acknowledge your efforts in inspiring and shaping future professionals.</p>
+      <p>Date: <span id="certDate">[Date]</span></p>
+      <p>Certificate ID: <span id="certId">[ID]</span></p>
+      <div class="signature-area">
+        <div class="sign">
+          <img src="signature.png" alt="Signature">
+          <p><strong>Head of Department</strong></p>
+        </div>
+      </div>
+      <div id="qrcode"></div>
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
